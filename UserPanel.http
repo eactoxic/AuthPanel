@@ -1,0 +1,6 @@
+@UserPanel_HostAddress = http://localhost:5104
+
+GET {{UserPanel_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,9 @@
+@{ ViewData["Title"] = "Admin Panel"; }
+
+<div class="mt-4">
+    <h2>Admin Panel</h2>
+    <p>This page is only visible to users with the Admin role.</p>
+    <div class="alert alert-info">
+        Logged in as: <strong>@User.FindFirst(System.Security.Claims.ClaimTypes.Email)?.Value</strong>
+    </div>
+</div>
